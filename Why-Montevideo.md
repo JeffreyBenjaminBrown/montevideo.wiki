@@ -1,7 +1,7 @@
-# Montevideo: like TidalCycles, but harder to use!
+# Montevideo: like [TidalCycles](https://tidalcycles.org/index.php/Welcome), but harder to use!
 
 
-I love TidalCycles. It left me wanting a few things, though:
+I love [TidalCycles](https://tidalcycles.org/index.php/Welcome). It left me wanting a few things, though:
 
 * An Applicative instance, 
 so you could make a pattern whose events were transformations,
